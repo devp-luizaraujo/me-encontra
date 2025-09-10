@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ME encontra</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      background: #206491;
+      color: #fff;
+    }
+    .container {
+      text-align: center;
+      max-width: 800px;
+      width: 100%;
+      padding: 1rem;
+    }
+    button {
+      padding: 1rem 2rem;
+      font-size: 1.2rem;
+      font-weight: bold;
+      background: #290404;
+      color: #fff;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+    button:hover {
+      transform: scale(1.05);
+    }
+    .content {
+      margin-top: 2rem;
+      display: none;
+    }
+    .content img {
+      max-width: 100%;
+      border-radius: 12px;
+      margin-bottom: 1rem;
+    }
+    .lyrics {
+      text-align: left;
+      white-space: pre-wrap;
+      line-height: 1.6;
+      margin-bottom: 1.5rem;
+    }
+    .ending {
+      font-weight: bold;
+      text-align: center;
+      font-size: 1.2rem;
+      color: #ffdfe0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <button id="showBtn"> ME ENCONTRA :D</button>
+
+    <div class="content" id="content">
+      <img src="IMG_1214.jpg" alt="Foto especial" />
+      <div class="lyrics" id="lyrics"></div>
+      <div class="ending">ana você é a mulher mais gata do mundo</div>
+    </div>
+  </div>
+
+  <script>
+    const userLyrics = `
+    Hoje eu vou sair para encontrar o amor
+Que espero há tanto tempo e ainda não rolou
+O vento diz que é hoje em meio à multidão
+Que eu vou encontrar a dona do meu coração
+Aí sempre sorrir e chorar
+E ter alguém pra compartilhar
+Sempre viver para alguém que me ama e dividir
+Sempre, felicidade e amor, então
+Me encontra
+Ou deixa eu te encontrar
+Me encontra
+Ou deixa eu te encontrar
+Me encontra
+Ou deixa eu te encontrar
+Me encontra
+Ou deixa eu te encontrar
+Eu não conheço todas as flores
+Mas vou mandar todas que eu puder
+Vivemos tempos de loucos amores
+Só é feliz quem sabe o que quer
+Me encontra
+Ou deixa eu te encontrar
+Me encontra
+Ou deixa eu te encontrar
+Me encontra
+Ou deixa eu te encontrar
+Me encontra
+Deixa eu te encontrar
+Fico pensando onde está você
+E se você estaria pensando em me encontrar
+Como sou, onde estou, e onde quero chegar
+Como sou, como é que vai ser, e onde vou te levar
+Mas se você me ver, pode acenar pra mim
+Já pensou que louco te encontrar assim?
+Eu vou na boa, eu vou na fé, sei que vou te encontrar
+E quando eu te encontrar, nós vamos comemorar
+Me encontra
+Ou deixa eu te encontrar
+Me encontra
+Ou deixa eu te encontrar
+Me encontra
+Ou deixa eu te encontrar
+Me encontra
+Deixa eu te encontrar
+Te encontrar
+    `;
+
+    const showBtn = document.getElementById("showBtn");
+    const content = document.getElementById("content");
+    const lyrics = document.getElementById("lyrics");
+
+    showBtn.addEventListener("click", () => {
+      lyrics.textContent = userLyrics.trim() || "Resumo: A música fala de reencontro, saudade e conexão.";
+      content.style.display = "block";
+      showBtn.style.display = "none"; // esconde o botão depois de clicar
+    });
+  </script>
+</body>
+</html>
